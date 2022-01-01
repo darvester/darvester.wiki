@@ -1,5 +1,6 @@
 
 ### 1. Installing
+*Python 3.8 or higher is required*
 - Clone the repository
 ```
 git clone https://github.com/V3ntus/darvester; cd darvester
