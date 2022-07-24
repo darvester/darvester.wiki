@@ -1,14 +1,17 @@
 Your `cfg.py.template` houses the main configuration values you need
 ```py
-TOKEN = "discord *user* token here"
+from logging import CRITICAL, INFO, WARNING
+
+TOKEN = "*discord user token here*"
 
 # Ignore these guilds
 IGNORE_GUILD = []
 
 # Enable debug messages
+# Also functions as `logging.DEBUG` for LOG_LEVEL
 DEBUG = False
 
-# Enable debug messages for Discord/discord.py-self
+# Enable debug messages for Discord/Selfcord
 # WARNING: Very spammy
 DEBUG_DISCORD = False
 
@@ -29,5 +32,12 @@ ID_WHITELIST = []
 # The amount of time that must pass before we harvest this user again
 # in seconds
 LAST_SCANNED_INTERVAL = 600
+
+# Default log level. Debug options override this
+LOG_LEVEL = WARNING
+
+# The path where the database will be dumped for the VCS
+# None defaults to $(pwd)/.darvester
+VCS_REPO_PATH = None
 ```
 If a value is `False` here, it can be overwritten by specifying its command line argument
